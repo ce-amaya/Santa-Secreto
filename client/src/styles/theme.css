@@ -1,0 +1,9 @@
+:root {
+  --bg-from:#23437e; --bg-mid:#2a519a; --bg-to:#672fc0;
+  --card:#f5f6fa; --gold:#d4af37; --red:#c41e3a; --red-dark:#a0172c;
+  --green:#165b33; --text:#2d2d2d; --muted:#666;
+  --font:'Segoe UI', system-ui, sans-serif;
+}
+* { box-sizing:border-box; }
+body { margin:0; font-family:var(--font); color:var(--text);
+  background:linear-gradient(135deg,var(--bg-from),var(--bg-mid) 40%,var(--bg-to)) fixed; min-height:100vh; }

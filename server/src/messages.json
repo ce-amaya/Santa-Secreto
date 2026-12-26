@@ -1,0 +1,14 @@
+{
+  "notFound": "La sala no existe o ya venció.",
+  "badCode": "El código de sala no es correcto.",
+  "notOwner": "Solo quien creó la sala puede hacer esto.",
+  "names": "Escribe entre 3 y 50 nombres distintos (máximo 30 letras cada uno).",
+  "started": "El sorteo ya comenzó. Reinícialo para agregar personas.",
+  "player": "Ese nombre no está en la sala.",
+  "pin": "El PIN debe tener 4 números.",
+  "wrongPin": "PIN incorrecto.",
+  "locked": "Demasiados intentos. Pide al organizador reiniciar el sorteo.",
+  "drawn": "Ya sorteaste. Consulta tu resultado con tu PIN.",
+  "notDrawn": "Todavía no has sorteado.",
+  "server": "Algo falló en el servidor."
+}

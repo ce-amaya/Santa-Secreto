@@ -1,7 +1,3 @@
-# No subir estos
-node_modules/
+node_modules
 .env
-*.env.local
-.DS_Store
-.vercel
-.env*.local
+dist

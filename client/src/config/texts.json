@@ -1,0 +1,11 @@
+{
+  "title": "Santa Secreto", "subtitle": "¡Descubre a quién le darás tu regalo!",
+  "id": "# de sorteo", "code": "Código de sala", "enter": "Entrar a la sala", "create": "Crear una sala nueva",
+  "owner": "Tu nombre (organizas y juegas)", "others": "Participantes (uno por línea, mínimo 2)", "createBtn": "Crear sala", "back": "Volver",
+  "select": "Selecciona tu nombre:", "choose": "-- Elige tu nombre --", "pin": "PIN secreto de 4 números",
+  "once": "⚠️ Solo puedes sortear una vez", "draw": "🎲 REALIZAR SORTEO", "see": "👀 VER MI RESULTADO",
+  "result": "Te toca dar regalo a:", "hide": "Ocultar resultado", "done": "ya sorteó",
+  "panel": "Panel del organizador", "add": "Agregar", "newName": "Nombre nuevo", "reset": "Reiniciar sorteo", "close": "Cerrar sala",
+  "confirmReset": "Se borran todos los resultados y PIN. Pulsa otra vez para confirmar", "confirmClose": "La sala se elimina. Pulsa otra vez para confirmar",
+  "share": "Comparte estos datos:", "refresh": "Actualizar", "exit": "Salir", "offline": "No hay conexión con el servidor."
+}
