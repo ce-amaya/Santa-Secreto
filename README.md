@@ -1,11 +1,5 @@
 # 🎅 Santa Secreto 🎁
-React + Vite (`client/`) y Node + Express (`server/`). Requiere Node 20.10 o superior.
 
-```bash
-cd server && cp .env.example .env && npm install && npm run dev   # terminal 1
-cd client && cp .env.example .env && npm install && npm run dev   # terminal 2
-```
-Abre http://localhost:5173. Guía completa en [MANUAL.md](MANUAL.md).
 
 
 
@@ -25,10 +19,10 @@ En un sorteo con papelitos alguien puede sacarse a sí mismo, hay que estar todo
 | ⏳ Temporal | Las salas duran máximo 7 días |
  
 ## 📸 Evidencias
-<!-- Guarda tus capturas en docs/evidencias/ con estos nombres -->
-| Entrar o crear sala | Sorteo |
+
+| Inico | Creacion de sorteo |
 |---|---|
-| ![Acceso a la sala](docs/evidencias/acceso.png) | ![Pantalla de sorteo](docs/evidencias/sorteo.png) |
+| ![Acceso a la sala](docs/evidencias/acceso.png) | ![Creacion de sorteo](docs/evidencias/sorteo.png) |
  
 | Resultado | Panel del organizador |
 |---|---|
